@@ -1,0 +1,4 @@
+un juego de plataformas en 2D con temática de fantasía medieval, donde el jugador controla una esfera mágica con habilidades únicas. Ambientado en un mundo encantado lleno de castillos flotantes, ruinas antiguas y bosques embrujados, el objetivo es simple pero desafiante: llegar del punto A al punto B superando trampas, enemigos y acertijos ambientales. Con una jugabilidad fluida y niveles cada vez más complejos, el juego mezcla acción, precisión y exploración en una aventura mágica de rebotes y desafíos.
+
+
+Link de itch.io: https://oscarst96.itch.io/magic-sphere-1

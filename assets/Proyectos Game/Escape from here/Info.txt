@@ -1,0 +1,3 @@
+Un juego de terror 3D en el que te quedas atrapado en un laberinto junto a un monstruo al cual le afecta la luz demasiado fuerte. Para lograr sobrevivir y escapar antes de que te atrape, deberás abrirte paso dentro de este laberinto en 3D teniendo en cuenta que al monstruo que te acecha le afecta la luz demasiado fuerte, haciendo que sobrevivir y escapar antes de que te atrape sea el objetivo constante en medio de este juego de terror 3D.
+
+Estado: En desarrollo

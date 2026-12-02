@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio de desarrollo de videojuegos, arte 3D y experiencias interactivas." />
+    <title>OSCAR. // Game Developer & 3D Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">OS<span>_</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#modelos">3D Lab</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://github.com/OscarST96" target="_blank" rel="noreferrer">GH ↗</a>
+        <a href="https://www.linkedin.com/in/oscar-coronel-mendoza" target="_blank" rel="noreferrer">IN ↗</a>
+        <a href="https://oscarst96.itch.io/" target="_blank" rel="noreferrer">ITCH ↗</a>
+        <a href="https://sketchfab.com/oscar.coronel" target="_blank" rel="noreferrer">SF ↗</a>
+        <button class="theme-toggle" aria-label="Cambiar tema">◐</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Disponible para colaborar · 2026</p>
+          <h1>Construyo mundos<br /><em>que se sienten vivos.</em></h1>
+          <p class="hero-text">Game Developer y artista 3D. Convierto ideas, mecánicas y polígonos en experiencias con personalidad.</p>
+          <div class="hero-actions"><a class="button primary" href="#proyectos">Ver proyectos <b>↓</b></a><a class="button text-button" href="#contacto">Hablemos <b>↗</b></a></div>
+        </div>
+        <div class="hero-orb reveal" aria-hidden="true"><div class="orb-ring ring-a"></div><div class="orb-ring ring-b"></div><div class="orb-core">PLAY<br /><small>THE<br />FUTURE</small></div><span class="orb-tag tag-one">UNITY</span><span class="orb-tag tag-two">3D / ART</span></div>
+        <div class="scroll-note">SCROLL PARA EXPLORAR <span>↓</span></div>
+      </section>
+
+      <section class="projects section" id="proyectos">
+        <div class="section-heading reveal"><div><p class="eyebrow">01 — TRABAJO SELECCIONADO</p><h2>Proyectos</h2></div><p>Una selección de juegos, prototipos y experiencias interactivas.</p></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+
+      <section class="models section" id="modelos">
+        <div class="section-heading reveal"><div><p class="eyebrow">02 — MODELADOS 3D</p><h2>Renders y<br /><em>gameplays.</em></h2></div><p>Una selección de piezas 3D: imágenes de renders y videos de demos o gameplays.</p></div>
+
+        <div class="gallery-block reveal">
+          <div class="gallery-head"><p class="gallery-label">IMÁGENES / RENDERS</p><span class="gallery-count" id="images-count">0 ARCHIVOS</span></div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+          <p class="gallery-note" id="images-note">Coloca tus imágenes en <code>assets/images/</code> y decláralas en <code>js/gallery-data.js</code>.</p>
+        </div>
+
+        <div class="video-block reveal">
+          <div class="gallery-head"><p class="gallery-label">VIDEOS / DEMOS</p><span class="gallery-count" id="videos-count">0 ARCHIVOS</span></div>
+          <div class="video-carousel">
+            <button class="carousel-button" id="prev-video" aria-label="Video anterior" disabled>←</button>
+            <div class="video-stage" id="video-stage"></div>
+            <button class="carousel-button" id="next-video" aria-label="Video siguiente" disabled>→</button>
+          </div>
+          <div class="video-meta" aria-live="polite"><span id="video-title">SIN VIDEOS TODAVÍA</span><span id="video-position">00 / 00</span></div>
+          <p class="gallery-note" id="videos-note">Coloca tus videos en <code>assets/videos/</code> y decláralos en <code>js/gallery-data.js</code>.</p>
+        </div>
+      </section>
+
+      <section class="about section" id="sobre-mi">
+        <div class="about-stamp reveal">PLAYER<br />ONE<br /><span>01</span></div>
+        <div class="about-copy reveal"><p class="eyebrow">03 — SOBRE MÍ</p><h2>Diseño sistemas,<br />no solo escenas.</h2><p>Me mueve ese punto exacto donde la tecnología deja paso a la emoción. Desarrollo experiencias jugables, construyo assets 3D y disfruto resolver los pequeños detalles que hacen que un mundo digital tenga alma.</p><a class="inline-link" href="#contacto">Conoce mi proceso <b>↗</b></a></div>
+        <div class="skills reveal"><p>STACK / HERRAMIENTAS</p><div class="skills-list"><span>Unity <b>C#</b></span><span>Unreal Engine <b>C++</b></span><span>Blender <b>3D</b></span><span>3ds Max <b>3D</b></span><span>Git <b>FLOW</b></span></div></div>
+      </section>
+
+      <section class="contact section" id="contacto"><p class="eyebrow reveal">04 — ¿TIENES UNA IDEA?</p><h2 class="reveal">Hagamos algo<br /><em>memorable.</em></h2><a class="contact-mail reveal" href="mailto:ocoronelfya29@gmail.com">ocoronelfya29@gmail.com <span>↗</span></a><div class="contact-foot reveal"><p>Basado en Perú · Disponible globalmente</p><div><a href="https://github.com/OscarST96" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/oscar-coronel-mendoza" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://oscarst96.itch.io/" target="_blank" rel="noreferrer">itch.io</a><a href="https://sketchfab.com/oscar.coronel" target="_blank" rel="noreferrer">Sketchfab</a></div></div></section>
+    </main>
+    <footer><span>© 2026 OSCAR / PORTFOLIO</span><span>DESIGNED FOR PLAY</span></footer>
+
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+      <div class="project-modal-backdrop" data-close-modal></div>
+      <div class="project-modal-panel">
+        <button class="project-modal-close" id="project-modal-close" aria-label="Cerrar proyecto">✕</button>
+        <div id="project-modal-body"></div>
+      </div>
+    </div>
+
+    <script src="js/projects-data.js"></script><script src="js/gallery-data.js"></script><script src="js/gallery.js"></script><script src="js/main.js"></script><script src="js/project-modal.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+# ============================================================
+#  ENLACES E INFORMACIÓN PERSONAL
+# ============================================================
+# Escribe tus datos después de los dos puntos ":". Puedes dejar
+# vacías las líneas que no uses, pero no borres los nombres.
+# Este archivo será la fuente para actualizar la web.
+
+[NOMBRE]
+Oscar
+
+[ALIAS / HANDLE]
+OSCAR_
+
+[ROL]
+Game Developer & 3D Artist
+
+[UBICACIÓN]
+Perú
+
+[EMAIL]
+ocoronelfya29@gmail.com
+
+[SOBRE MÍ]
+Game Developer y artista 3D. Convierto ideas, mecánicas y polígonos en experiencias con personalidad.
+
+[STACK]
+Unity, Unreal Engine, Blender, 3ds Max, Git
+
+[REDES]
+GitHub:      https://github.com/OscarST96
+LinkedIn:    https://www.linkedin.com/in/oscar-coronel-mendoza
+itch.io:     https://oscarst96.itch.io/
+Sketchfab:   https://sketchfab.com/oscar.coronel
+ArtStation:
+YouTube:
+Instagram:
+
+[PROYECTOS]
+# Un bloque por proyecto. Copia y pega el bloque para añadir más.
+#
+# PROYECTO 1
+# Nombre:
+# Tipo:
+# Rol:
+# Herramientas:
+# Descripción corta:
+# Descripción larga:
+# Imagen de portada:   assets/images/mi-proyecto.jpg
+# Video:               assets/videos/mi-proyecto.mp4
+# itch.io:             https://...
+# GitHub:              https://...
+# Sketchfab:           https://...
